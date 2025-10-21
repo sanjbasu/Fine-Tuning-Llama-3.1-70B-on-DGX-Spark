@@ -1,4 +1,5 @@
-# Fine-Tuning Llama 3.1 70B on Your Desk: A Complete LoRA Workflow
+# Fine-Tuning Llama 3.1 70B on DGX SPaek 
+A Complete LoRA Workflow
 
 ## Introduction
 
