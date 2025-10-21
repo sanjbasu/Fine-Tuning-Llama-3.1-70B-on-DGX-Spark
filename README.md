@@ -1,4 +1,4 @@
-# Fine-Tuning Llama 3.1 70B on DGX SPaek 
+# Fine-Tuning Llama 3.1 70B on DGX SPARK 
 A Complete LoRA Workflow
 
 ## Introduction
